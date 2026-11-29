@@ -35,3 +35,10 @@ En este documento se registran las decisiones arquitectónicas, cambios de dise�
   - Excluir `.env` desde el primer commit mediante `.gitignore` y distribuir únicamente `.env.example`.
   - Utilizar las ramas `main` (estable por hito), `develop` (integración) y ramas `feature/TXX-descripcion` o `fix/descripcion` con mensajes bajo la convención *Conventional Commits*.
 - **Consecuencias:** Trazabilidad directa entre cada commit, su tarea (`T01`–`T33`) en GitHub Projects y los Issues asociados.
+
+### [DT-03] Uso de transacciones PDO para guardar puesto y equipo de forma atómica (RC-02)
+- **Fecha:** 19/11/2026
+- **Tareas afectadas:** T04, T07, T15
+- **Contexto / Motivo:** Si falla el registro del préstamo del equipo asociado tras insertar la reserva del puesto o la sala, quedarían datos incompletos en la base de datos.
+- **Decisión adoptada:** Envolver la creación de la reserva principal y del equipamiento asociado dentro de una misma transacción PDO sobre tablas InnoDB (`beginTransaction`, `commit`, `rollBack`), conforme al cambio aprobado `RC-02`.
+- **Consecuencias:** Garantiza la integridad referencial evitando reservas a medias sin añadir librerías externas, costes ni horas adicionales sobre el cronograma.

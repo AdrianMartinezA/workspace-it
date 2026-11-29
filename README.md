@@ -73,3 +73,4 @@ workspace-it/
   - [Evaluación de usabilidad con usuarios](./docs/evaluacion_usuarios.md)
   - [Matriz de criterios de aceptación y requisitos](./docs/matriz_requisitos.md)
   - [Diagrama de Gantt](./docs/diagrama_gantt.png)
+  - [Captura del tablero Kanban](./docs/tablero_kanban.png)

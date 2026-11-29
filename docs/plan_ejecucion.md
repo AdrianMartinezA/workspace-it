@@ -116,8 +116,8 @@ El seguimiento diario se realiza en **GitHub Projects** vinculado al repositorio
 1. **Pendiente**
 2. **Esta semana**
 3. **En curso** *(máximo 2 tareas simultáneas)*
-4. **En pruebas**
-5. **Terminado**
+4. **En revisión**
+5. **Hecho**
 
 ### 4.2. Control de versiones, ramas y commits
 - `main`: versión estable. Solo recibe fusiones al cerrar un hito verificado.
@@ -129,7 +129,7 @@ El seguimiento diario se realiza en **GitHub Projects** vinculado al repositorio
   - `docs(T04): añade el esquema relacional definitivo`
 
 ### 4.3. Criterio de tarea terminada (*Definition of Done*)
-Una tarea solo pasa a «Terminado» cuando cumple su resultado verificable y además:
+Una tarea solo pasa a «Hecho» cuando cumple su resultado verificable y además:
 1. El entregable existe (script SQL, endpoint, vista…) y funciona según lo especificado.
 2. Si es código de servidor, está probado en Postman con un caso válido y con datos erróneos.
 3. Si es una vista, se visualiza correctamente en escritorio y móvil sin errores en consola.
