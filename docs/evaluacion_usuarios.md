@@ -15,7 +15,7 @@
 
 ## Ficha de evaluación
 
-**Participante:** U-___ · **Fecha:** ___/___/2027 · **Perfil:** Empleado / Técnico IT / Administrador · **Dispositivo:** ordenador / móvil
+**Participante:** U-\_\_\_ · **Fecha:** \_\_/\_\_/2027 · **Perfil:** Empleado / Técnico IT / Administrador · **Dispositivo:** ordenador / móvil
 
 **Parte 1. Tareas realizadas.** El observador rodea una opción y anota dónde hubo dudas.
 - Buscar un recurso libre y reservarlo: sin ayuda / con dudas / no completada
