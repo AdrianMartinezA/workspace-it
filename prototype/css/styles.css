@@ -1,0 +1,94 @@
+:root {
+
+    /* Paleta base */
+    --ws-primary: #1B43C6;
+    --ws-primary-hover: #13329A;
+    --ws-accent: #D95D24;
+    --ws-bg: #F3F1EC;
+    --ws-surface: #FFFFFF;
+    --ws-ink: #141923;
+    --ws-muted: #586170;
+    --ws-border: #D6D9E0;
+
+    /* Colores de estado */
+    --ws-ok-text: #246A47;
+    --ws-ok-bg: #E6F3EC;
+    --ws-reserved-text: #5B4B8A;
+    --ws-reserved-bg: #EFEBF7;
+    --ws-maintenance-text: #B43425;
+    --ws-maintenance-bg: #FBEAE8;
+
+    /* Tipografías y radio */
+
+    --ws-font-heading: 'Bricolage Grotesque', system-ui, sans-serif;
+    --ws-font-body: 'DM Sans', system-ui, sans-serif;
+    --ws-font-mono: 'Space Mono', monospace;
+    --ws-radius: 8px;
+
+    /* Adaptación a bootstrap */
+
+    --bs-primary: var(--ws-primary);
+    --bs-primary-rgb: 27, 67, 198;
+    --bs-body-bg: var(--ws-bg);
+    --bs-body-color: var(--ws-ink);
+    --bs-secondary-color: var(--ws-muted);
+    --bs-border-color: var(--ws-border);
+    --bs-border-radius: var(--ws-radius);
+    --bs-font-sans-serif: var(--ws-font-body);
+
+}
+
+/* Encabezados y datos */
+h1,
+h2,
+h3,
+.h1,
+.h2,
+.h3 {
+    font-family: var(--ws-font-heading);
+    letter-spacing: -0.015em;
+}
+
+.ws-mono {
+    font-family: var(--ws-font-mono);
+    font-size: 0.85rem;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--ws-primary);
+    --bs-btn-border-color: var(--ws-primary);
+    --bs-btn-hover-bg: var(--ws-primary-hover);
+    --bs-btn-hover-border-color: var(--ws-primary-hover);
+    --bs-btn-active-bg: var(--ws-primary-hover);
+    --bs-btn-active-border-color: var(--ws-primary-hover);
+}
+
+.btn-accent {
+    --bs-btn-color: #FFFFFF;
+    --bs-btn-bg: var(--ws-accent);
+    --bs-btn-hover-color: #FFFFFF;
+    --bs-btn-hover-bg: #B84B1B;
+    --bs-btn-active-color: #FFFFFF;
+    --bs-btn-active-bg: #A04016;
+    --bs-btn-active-border-color: #A04016;
+    --bs-btn-border-color: var(--ws-accent);
+    --bs-btn-hover-border-color: #B84B1B;
+}
+
+.badge-disponible {
+    color: var(--ws-ok-text);
+    background-color: var(--ws-ok-bg);
+    border: 1px solid var(--ws-ok-text);
+}
+
+.badge-reservado {
+    color: var(--ws-reserved-text);
+    background-color: var(--ws-reserved-bg);
+    border: 1px solid var(--ws-reserved-text);
+}
+
+.badge-mantenimiento {
+    color: var(--ws-maintenance-text);
+    background-color: var(--ws-maintenance-bg);
+    border: 1px solid var(--ws-maintenance-text);
+}
