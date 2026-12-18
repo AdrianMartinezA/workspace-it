@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkSpace IT · Inicio</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <!-- Menú superior (Navbar) -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+            <div class="container">
+                <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="var(--ws-primary)" class="me-2"
+                        aria-hidden="true">
+                        <rect width="24" height="24" rx="6" />
+                        <path d="M7 8h10v2H7zm0 4h10v2H7zm0 4h6v2H7z" fill="#ffffff" />
+                    </svg>
+                    WorkSpace IT
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="reserva.html">Reserva</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gestion-reserva.html">Mis reservas</a>
+                        </li>
+                        <li class="nav-item ms-lg-2">
+                            <a class="btn btn-primary" href="login.html">Iniciar sesión</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow-1">
+        <!-- Hero (Presentación) -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <h1 class="display-5 fw-bold mb-3">
+                            WorkSpace IT: gestiona tus espacios y equipos en un solo lugar
+                        </h1>
+                        <p class="lead text-secondary mb-4">
+                            Aplicación web para pymes tecnológicas con trabajo híbrido que permite gestionar desde un
+                            mismo sitio la reserva de puestos rotativos, salas de reuniones y el préstamo de equipos
+                            informáticos y ergonómicos compartidos.
+                        </p>
+                        <!-- Botones de acción (Buttons) -->
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="reserva.html" class="btn btn-primary btn-lg">Reservar ahora</a>
+                            <a href="login.html" class="btn btn-outline-primary btn-lg">Iniciar sesión</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Carrusel de recursos (Carousel) -->
+        <section class="py-5">
+            <div class="container">
+                <h2 class="h3 fw-bold mb-4">Qué puedes reservar en WorkSpace IT</h2>
+
+                <div id="carruselRecursos" class="carousel slide rounded overflow-hidden shadow-sm"
+                    data-bs-ride="carousel">
+                    <!-- Indicadores -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carruselRecursos" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Diapositiva 1: Puestos rotativos"></button>
+                        <button type="button" data-bs-target="#carruselRecursos" data-bs-slide-to="1"
+                            aria-label="Diapositiva 2: Salas de reuniones"></button>
+                        <button type="button" data-bs-target="#carruselRecursos" data-bs-slide-to="2"
+                            aria-label="Diapositiva 3: Equipamiento"></button>
+                    </div>
+
+                    <!-- Diapositivas -->
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="ratio ratio-16x9">
+                                <img src="img/puestos.jpeg" class="d-block w-100 object-fit-cover"
+                                    alt="Oficina moderna con puestos de trabajo rotativos y monitores">
+                            </div>
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded px-3 py-2">
+                                <h3 class="h5 mb-1">Puestos rotativos</h3>
+                                <p class="mb-0">Reserva tu escritorio con monitor y conexión rápida para los días de
+                                    oficina.</p>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="ratio ratio-16x9">
+                                <img src="img/salas.jpeg" class="d-block w-100 object-fit-cover"
+                                    alt="Sala de reuniones acristalada equipada con pantalla y mesa amplia">
+                            </div>
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded px-3 py-2">
+                                <h3 class="h5 mb-1">Salas de reuniones</h3>
+                                <p class="mb-0">Espacios equipados para videollamadas, dailies y sesiones con clientes.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="ratio ratio-16x9">
+                                <img src="img/equipos.jpeg" class="d-block w-100 object-fit-cover"
+                                    alt="Portátiles, teclados ergonómicos y periféricos listos para préstamo">
+                            </div>
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded px-3 py-2">
+                                <h3 class="h5 mb-1">Equipamiento informático y ergonómico</h3>
+                                <p class="mb-0">Solicita portátiles, soportes, ratones verticales o auriculares según
+                                    necesites.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Controles anterior / siguiente -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carruselRecursos"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carruselRecursos"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tarjetas de ventajas (Cards) -->
+        <section class="py-5">
+            <div class="container">
+                <h2 class="h3 fw-bold mb-4">¿Por qué usar WorkSpace IT?</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 bg-white shadow-sm">
+                            <div class="card-body p-4">
+                                <h3 class="h5 card-title fw-bold mb-2">Adiós a las hojas de cálculo</h3>
+                                <p class="card-text text-secondary mb-0">
+                                    Centraliza en una sola plataforma la disponibilidad de puestos rotativos y salas,
+                                    eliminando el caos de correos y Excels desactualizados.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 bg-white shadow-sm">
+                            <div class="card-body p-4">
+                                <h3 class="h5 card-title fw-bold mb-2">Cero solapamientos</h3>
+                                <p class="card-text text-secondary mb-0">
+                                    Consulta en tiempo real qué recursos están libres o reservados por fecha y franja
+                                    horaria para evitar reservas duplicadas en la oficina.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 bg-white shadow-sm">
+                            <div class="card-body p-4">
+                                <h3 class="h5 card-title fw-bold mb-2">Control de préstamos</h3>
+                                <p class="card-text text-secondary mb-0">
+                                    Lleva un registro claro del equipamiento informático y ergonómico compartido: quién
+                                    tiene cada portátil, monitor o periférico y cuándo lo devuelve.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página (Footer) -->
+    <footer class="bg-body-tertiary border-top py-4 mt-5">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-12 col-md-4">
+                    <a class="d-flex align-items-center text-decoration-none text-dark fw-bold mb-2" href="index.html">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--ws-primary)" class="me-2"
+                            aria-hidden="true">
+                            <rect width="24" height="24" rx="6" />
+                            <path d="M7 8h10v2H7zm0 4h10v2H7zm0 4h6v2H7z" fill="#ffffff" />
+                        </svg>
+                        WorkSpace IT
+                    </a>
+                    <p class="text-secondary small mb-0">
+                        Plataforma de gestión y reserva de espacios de trabajo y equipamiento tecnológico.
+                    </p>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h2 class="h6 fw-bold mb-3">Navegación</h2>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><a href="index.html" class="text-secondary text-decoration-none">Inicio</a></li>
+                        <li class="mb-2"><a href="reserva.html" class="text-secondary text-decoration-none">Reserva</a></li>
+                        <li class="mb-2"><a href="gestion-reserva.html" class="text-secondary text-decoration-none">Mis reservas</a></li>
+                        <li><a href="login.html" class="text-secondary text-decoration-none">Iniciar sesión</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h2 class="h6 fw-bold mb-3">Síguenos</h2>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-secondary" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="text-secondary" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="text-secondary" aria-label="X (Twitter)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-top mt-4 pt-3 text-center text-secondary small">
+                &copy; 2026 WorkSpace IT - Proyecto Intermodular 2º DAW.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkSpace IT · Mis reservas</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <!-- Menú superior (Navbar) -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+            <div class="container">
+                <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="var(--ws-primary)" class="me-2"
+                        aria-hidden="true">
+                        <rect width="24" height="24" rx="6" />
+                        <path d="M7 8h10v2H7zm0 4h10v2H7zm0 4h6v2H7z" fill="#ffffff" />
+                    </svg>
+                    WorkSpace IT
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="reserva.html">Reserva</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="gestion-reserva.html">Mis reservas</a>
+                        </li>
+                        <li class="nav-item ms-lg-2">
+                            <a class="btn btn-primary" href="login.html">Iniciar sesión</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow-1">
+        <div class="container py-4">
+            <!-- Migas de pan (Breadcrumb) -->
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-3">
+                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Mis reservas</li>
+                </ol>
+            </nav>
+
+            <!-- Encabezado -->
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+                <div>
+                    <h1 class="h2 fw-bold mb-1">Mis reservas</h1>
+                    <p class="text-secondary mb-0">
+                        Consulta, filtra o gestiona tus reservas activas e historial de préstamos.
+                    </p>
+                </div>
+                <a href="reserva.html" class="btn btn-primary">+ Nueva reserva</a>
+            </div>
+
+            <!-- Formulario de filtros (Form) -->
+            <div class="card bg-white shadow-sm mb-4">
+                <div class="card-body p-4">
+                    <form action="#" method="get" class="row g-3 align-items-end">
+                        <div class="col-12 col-md-4">
+                            <label for="buscarRecurso" class="form-label fw-medium">Buscar recurso</label>
+                            <input type="search" id="buscarRecurso" class="form-control"
+                                placeholder="Ej. Puesto A-12, Sala...">
+                        </div>
+                        <div class="col-12 col-md-3">
+                            <label for="filtroCategoria" class="form-label fw-medium">Categoría</label>
+                            <select id="filtroCategoria" class="form-select">
+                                <option value="" selected>Todas</option>
+                                <option value="puesto">Puestos rotativos</option>
+                                <option value="sala">Salas de reuniones</option>
+                                <option value="equipo">Equipamiento</option>
+                            </select>
+                        </div>
+                        <div class="col-12 col-md-3">
+                            <label for="filtroEstado" class="form-label fw-medium">Estado</label>
+                            <select id="filtroEstado" class="form-select">
+                                <option value="" selected>Todos</option>
+                                <option value="activa">Activa</option>
+                                <option value="pendiente">Pendiente de devolución</option>
+                                <option value="finalizada">Finalizada</option>
+                            </select>
+                        </div>
+                        <div class="col-12 col-md-2">
+                            <button type="submit" class="btn btn-primary w-100">Filtrar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Tarjetas de reservas (Cards) -->
+            <div class="row g-3 mb-5">
+                <!-- Card: Reserva activa 1 -->
+                <div class="col-12 col-md-6">
+                    <div class="card h-100 bg-white shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h2 class="h5 fw-bold mb-0">Puesto A-12</h2>
+                                <span class="badge badge-reservado">Reservado</span>
+                            </div>
+                            <p class="ws-mono text-secondary mb-2">22/12/2026 · 08:30 - 14:00</p>
+                            <p class="small text-secondary mb-3">
+                                Zona silenciosa · Monitor 27" USB-C y silla ergonómica.
+                            </p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <button type="button" class="btn btn-outline-danger btn-sm">Cancelar reserva</button>
+                                <button type="button" class="btn btn-outline-secondary btn-sm">Notificar incidencia</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Reserva activa 2 -->
+                <div class="col-12 col-md-6">
+                    <div class="card h-100 bg-white shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h2 class="h5 fw-bold mb-0">Sala Lovelace</h2>
+                                <span class="badge badge-reservado">Reservado</span>
+                            </div>
+                            <p class="ws-mono text-secondary mb-2">23/12/2026 · 10:00 - 12:00</p>
+                            <p class="small text-secondary mb-3">
+                                Reunión de seguimiento · Pantalla 65" y sistema de videoconferencia.
+                            </p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <button type="button" class="btn btn-outline-danger btn-sm">Cancelar reserva</button>
+                                <button type="button" class="btn btn-outline-secondary btn-sm">Notificar incidencia</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Préstamo en uso -->
+                <div class="col-12 col-md-6">
+                    <div class="card h-100 bg-white shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h2 class="h5 fw-bold mb-0">Kit Ergonómico #04</h2>
+                                <span class="badge badge-disponible">En uso</span>
+                            </div>
+                            <p class="ws-mono text-secondary mb-2">18/12/2026 - 24/12/2026</p>
+                            <p class="small text-secondary mb-3">
+                                Préstamo semanal · Soporte elevador, teclado inalámbrico y ratón vertical.
+                            </p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <button type="button" class="btn btn-outline-primary btn-sm">Marcar devolución</button>
+                                <button type="button" class="btn btn-outline-secondary btn-sm">Notificar incidencia</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Reserva finalizada -->
+                <div class="col-12 col-md-6">
+                    <div class="card h-100 bg-white shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h2 class="h5 fw-bold mb-0">Puesto B-05</h2>
+                                <span class="badge text-bg-secondary">Finalizada</span>
+                            </div>
+                            <p class="ws-mono text-secondary mb-2">10/12/2026 · 08:30 - 18:30</p>
+                            <p class="small text-secondary mb-3">
+                                Zona colaborativa · Reserva completada sin incidencias.
+                            </p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <button type="button" class="btn btn-outline-secondary btn-sm" disabled>
+                                    Reserva finalizada
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paginación (Pagination) -->
+            <nav aria-label="Paginación de reservas">
+                <ul class="pagination justify-content-center mb-0">
+                    <li class="page-item disabled">
+                        <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Anterior</a>
+                    </li>
+                    <li class="page-item active" aria-current="page">
+                        <a class="page-link" href="#">1</a>
+                    </li>
+                    <li class="page-item">
+                        <a class="page-link" href="#">2</a>
+                    </li>
+                    <li class="page-item">
+                        <a class="page-link" href="#">3</a>
+                    </li>
+                    <li class="page-item">
+                        <a class="page-link" href="#">Siguiente</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </main>
+
+    <!-- Pie de página (Footer) -->
+    <footer class="bg-body-tertiary border-top py-4 mt-5">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-12 col-md-4">
+                    <a class="d-flex align-items-center text-decoration-none text-dark fw-bold mb-2" href="index.html">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--ws-primary)" class="me-2"
+                            aria-hidden="true">
+                            <rect width="24" height="24" rx="6" />
+                            <path d="M7 8h10v2H7zm0 4h10v2H7zm0 4h6v2H7z" fill="#ffffff" />
+                        </svg>
+                        WorkSpace IT
+                    </a>
+                    <p class="text-secondary small mb-0">
+                        Plataforma de gestión y reserva de espacios de trabajo y equipamiento tecnológico.
+                    </p>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h2 class="h6 fw-bold mb-3">Navegación</h2>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><a href="index.html" class="text-secondary text-decoration-none">Inicio</a></li>
+                        <li class="mb-2"><a href="reserva.html" class="text-secondary text-decoration-none">Reserva</a></li>
+                        <li class="mb-2"><a href="gestion-reserva.html" class="text-secondary text-decoration-none">Mis reservas</a></li>
+                        <li><a href="login.html" class="text-secondary text-decoration-none">Iniciar sesión</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h2 class="h6 fw-bold mb-3">Síguenos</h2>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-secondary" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="text-secondary" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="text-secondary" aria-label="X (Twitter)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-top mt-4 pt-3 text-center text-secondary small">
+                &copy; 2026 WorkSpace IT - Proyecto Intermodular 2º DAW.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

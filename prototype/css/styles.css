@@ -1,9 +1,8 @@
 :root {
-
     /* Paleta base */
     --ws-primary: #1B43C6;
     --ws-primary-hover: #13329A;
-    --ws-accent: #D95D24;
+    --ws-accent: #C44D18;
     --ws-bg: #F3F1EC;
     --ws-surface: #FFFFFF;
     --ws-ink: #141923;
@@ -19,26 +18,27 @@
     --ws-maintenance-bg: #FBEAE8;
 
     /* Tipografías y radio */
-
     --ws-font-heading: 'Bricolage Grotesque', system-ui, sans-serif;
     --ws-font-body: 'DM Sans', system-ui, sans-serif;
     --ws-font-mono: 'Space Mono', monospace;
     --ws-radius: 8px;
 
-    /* Adaptación a bootstrap */
-
+    /* Adaptación de variables de Bootstrap 5 */
     --bs-primary: var(--ws-primary);
     --bs-primary-rgb: 27, 67, 198;
+    --bs-link-color: var(--ws-primary);
+    --bs-link-color-rgb: 27, 67, 198;
+    --bs-link-hover-color: var(--ws-primary-hover);
+    --bs-link-hover-color-rgb: 19, 50, 154;
     --bs-body-bg: var(--ws-bg);
     --bs-body-color: var(--ws-ink);
     --bs-secondary-color: var(--ws-muted);
     --bs-border-color: var(--ws-border);
     --bs-border-radius: var(--ws-radius);
     --bs-font-sans-serif: var(--ws-font-body);
-
 }
 
-/* Encabezados y datos */
+/* Encabezados y datos técnicos */
 h1,
 h2,
 h3,
@@ -54,6 +54,7 @@ h3,
     font-size: 0.85rem;
 }
 
+/* Botones personalizados */
 .btn-primary {
     --bs-btn-bg: var(--ws-primary);
     --bs-btn-border-color: var(--ws-primary);
@@ -63,18 +64,35 @@ h3,
     --bs-btn-active-border-color: var(--ws-primary-hover);
 }
 
+.btn-outline-primary {
+    --bs-btn-color: var(--ws-primary);
+    --bs-btn-border-color: var(--ws-primary);
+    --bs-btn-hover-bg: var(--ws-primary);
+    --bs-btn-hover-border-color: var(--ws-primary);
+    --bs-btn-active-bg: var(--ws-primary-hover);
+    --bs-btn-active-border-color: var(--ws-primary-hover);
+}
+
 .btn-accent {
     --bs-btn-color: #FFFFFF;
     --bs-btn-bg: var(--ws-accent);
-    --bs-btn-hover-color: #FFFFFF;
-    --bs-btn-hover-bg: #B84B1B;
-    --bs-btn-active-color: #FFFFFF;
-    --bs-btn-active-bg: #A04016;
-    --bs-btn-active-border-color: #A04016;
     --bs-btn-border-color: var(--ws-accent);
-    --bs-btn-hover-border-color: #B84B1B;
+    --bs-btn-hover-color: #FFFFFF;
+    --bs-btn-hover-bg: #A33F12;
+    --bs-btn-hover-border-color: #A33F12;
+    --bs-btn-active-color: #FFFFFF;
+    --bs-btn-active-bg: #8C350F;
+    --bs-btn-active-border-color: #8C350F;
 }
 
+/* Paginación con colores de marca */
+.pagination {
+    --bs-pagination-bg: var(--ws-surface);
+    --bs-pagination-active-bg: var(--ws-primary);
+    --bs-pagination-active-border-color: var(--ws-primary);
+}
+
+/* Insignias de estado (Badges) */
 .badge-disponible {
     color: var(--ws-ok-text);
     background-color: var(--ws-ok-bg);
