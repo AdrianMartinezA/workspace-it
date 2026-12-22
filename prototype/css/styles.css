@@ -92,7 +92,7 @@ h3,
     --bs-pagination-active-border-color: var(--ws-primary);
 }
 
-/* Insignias de estado (Badges) */
+/* Insignias de estado */
 .badge-disponible {
     color: var(--ws-ok-text);
     background-color: var(--ws-ok-bg);
@@ -109,4 +109,88 @@ h3,
     color: var(--ws-maintenance-text);
     background-color: var(--ws-maintenance-bg);
     border: 1px solid var(--ws-maintenance-text);
+}
+
+/* Estilos calendario */
+/* Celdas y contenido del calendario */
+.calendario-tabla td {
+    height: 3.4rem;
+    padding: 0.25rem;
+    vertical-align: middle;
+    user-select: none;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.calendario-tabla .cal-num {
+    display: block;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.calendario-tabla .cal-simbolo {
+    display: block;
+    font-size: 0.7rem;
+    line-height: 1;
+}
+
+/* Colores de estado de cada día */
+.cal-vacio,
+.calendario-tabla td.cal-vacio {
+    background-color: var(--ws-bg);
+}
+
+.cal-disponible,
+.calendario-tabla td.cal-disponible {
+    background-color: var(--ws-ok-bg);
+    color: var(--ws-ok-text);
+    cursor: pointer;
+}
+
+.cal-parcial,
+.calendario-tabla td.cal-parcial {
+    background-color: var(--ws-reserved-bg);
+    color: var(--ws-reserved-text);
+    cursor: pointer;
+}
+
+.cal-completo,
+.calendario-tabla td.cal-completo {
+    background-color: var(--ws-maintenance-bg);
+    color: var(--ws-maintenance-text);
+    cursor: not-allowed;
+}
+
+.cal-no-disponible,
+.calendario-tabla td.cal-no-disponible {
+    background-color: var(--ws-bg);
+    color: var(--ws-muted);
+    cursor: not-allowed;
+}
+
+/* Día actual, resaltado al pasar el ratón y día seleccionado */
+.calendario-tabla td.cal-hoy {
+    outline: 2px solid var(--ws-primary);
+    outline-offset: -2px;
+}
+
+.calendario-tabla td.cal-hover {
+    filter: brightness(0.92);
+    box-shadow: inset 0 0 0 2px rgba(var(--bs-primary-rgb), 0.45);
+}
+
+.calendario-tabla td.cal-seleccionado {
+    background-color: var(--ws-primary);
+    color: #ffffff;
+}
+
+/* Muestra de color de la leyenda */
+.leyenda-muestra {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.4rem;
+    height: 1.4rem;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.75rem;
 }
