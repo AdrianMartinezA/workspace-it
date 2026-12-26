@@ -22,7 +22,7 @@ Cada caso se anota con su resultado real al ejecutarlo. Si falla, se marca como 
 
 ## Casos de prueba del calendario (Fase 5B)
 
-Pruebas ejecutadas el 22/12/2026 en el navegador. Recurso: Sala Lovelace. Los días de las reservas se calculan desde la fecha actual, así que cambian si se repiten otro día.
+Pruebas ejecutadas en el navegador el 22/12/2026, salvo CP-CAL-10, que es del 26/12/2026. Recurso: Sala Lovelace. Los días de las reservas se calculan desde la fecha actual, así que cambian si se repiten otro día.
 
 | ID | Requisito | Acción o procedimiento | Resultado esperado | Resultado obtenido | Estado |
 |---|---|---|---|---|---|
@@ -35,6 +35,6 @@ Pruebas ejecutadas el 22/12/2026 en el navegador. Recurso: Sala Lovelace. Los d�
 | CP-CAL-07 | Resaltado | Pasar el ratón por 23/12 (parcial), 28/12 (seleccionado) y 24/12 (completo) | Solo se resalta el 23 | Se resalta el 23; el 28 y el 24 no cambian | Superada |
 | CP-CAL-08 | Año fuera del desplegable | Desde diciembre de 2029, flecha derecha | Se añade 2030 al desplegable | Enero de 2030 visible y seleccionado | Superada |
 | CP-CAL-09 | Fecha escrita a mano | Escribir 25/12/2026 en el campo fecha | El formulario no acepta un día no reservable | El formulario lo daba por válido | Fallida |
-| CP-CAL-10 | Repetición de CP-CAL-09 | Con el campo ya de solo lectura, enviar el formulario sin elegir día | No se envía y aparece un aviso | Aviso «Elige primero un día disponible en el calendario.» y sin envío | Superada |
+| CP-CAL-10 | Repetición de CP-CAL-09 | Con el campo ya de solo lectura, escribir 25/12/2026 | El campo no admite la fecha escrita | El campo sigue vacío y, con un día ya elegido, no cambia | Superada |
 
-CP-CAL-09 falló: el campo fecha se podía escribir a mano y se saltaba el calendario. Se corrigió poniéndolo de solo lectura y comprobando al enviar que haya un día elegido (CP-CAL-10).
+CP-CAL-09 falló: el campo fecha se podía escribir a mano y se saltaba el calendario. Se corrigió poniéndolo de solo lectura: ahora la fecha solo se puede elegir en el calendario (CP-CAL-10).
