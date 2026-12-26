@@ -1,6 +1,5 @@
 // Recurso actual y sus franjas horarias
 const RECURSO_ACTUAL = {
-  id: "sala-lovelace",
   nombre: "Sala Lovelace",
   franjas: ["08:30 - 11:00", "11:30 - 14:00", "15:00 - 18:30"],
 };

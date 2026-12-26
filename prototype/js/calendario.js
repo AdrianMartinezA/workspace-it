@@ -153,7 +153,7 @@ function renderizarCalendario(anio, mes) {
 
   let fila = document.createElement("tr");
 
-  // 1. Celdas vacías antes del día 1
+  // Celdas vacías antes del día 1
   for (let i = 0; i < huecosIniciales; i++) {
     const tdVacio = document.createElement("td");
     tdVacio.classList.add("cal-vacio");
@@ -205,15 +205,13 @@ function renderizarCalendario(anio, mes) {
   }
 
   // Rellenar huecos vacíos al final de la última semana
-  while (fila.children.length > 0 && fila.children.length < 7) {
+  while (fila.children.length < 7) {
     const tdVacio = document.createElement("td");
     tdVacio.classList.add("cal-vacio");
     fila.appendChild(tdVacio);
   }
 
-  if (fila.children.length > 0) {
-    calendarioCuerpo.appendChild(fila);
-  }
+  calendarioCuerpo.appendChild(fila);
 }
 
 // Configura los desplegables y botones de navegación

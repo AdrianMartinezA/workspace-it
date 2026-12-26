@@ -3,7 +3,6 @@
 // =========================================================
 
 const tablaCalendario = document.getElementById("tablaCalendario");
-const formReserva = document.getElementById("formReserva");
 const inputFechaReserva = document.getElementById("fechaReserva");
 const calAviso = document.getElementById("calAviso");
 const calDetalleDia = document.getElementById("calDetalleDia");
@@ -86,9 +85,7 @@ tablaCalendario.addEventListener("click", (evento) => {
 
   // Si no es reservable, informamos en el documento y no seleccionamos
   if (!esReservable) {
-    mostrarAviso(
-      celda.dataset.motivo || "Este día no está disponible para reservar.",
-    );
+    mostrarAviso(celda.dataset.motivo);
     return;
   }
 
@@ -140,17 +137,4 @@ tablaCalendario.addEventListener("mouseout", (evento) => {
   if (celda.contains(evento.relatedTarget)) return;
 
   celda.classList.remove("cal-hover");
-});
-
-// =========================================================
-// Comprobación del formulario
-// =========================================================
-
-// La fecha es de solo lectura, así que "required" no actúa sobre ella
-formReserva.addEventListener("submit", (evento) => {
-  if (inputFechaReserva.value === "") {
-    evento.preventDefault();
-    mostrarAviso("Elige primero un día disponible en el calendario.");
-    calAviso.scrollIntoView({ block: "center" });
-  }
 });

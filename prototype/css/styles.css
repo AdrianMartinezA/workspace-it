@@ -134,7 +134,6 @@ h3,
 }
 
 /* Colores de estado de cada día */
-.cal-vacio,
 .calendario-tabla td.cal-vacio {
     background-color: var(--ws-bg);
 }
